@@ -1,0 +1,34 @@
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: beige;
+}
+#Header {
+  text-align: center;
+}
+.armanResume, .daniyarResume {
+  border: 2px solid black;
+  margin-bottom: 20px;
+  text-align: center;
+  padding: 20px;
+  background-color: white;
+}
+form label,
+form input {
+  margin: 6px 6px 6px 0px;
+}
+.button {
+  border-radius: 10px;
+  width: 170px;
+  height: 30px;
+}
+.button:hover {
+  background-color: lime;
+  border:none;
+}
+.armanResume a, .daniyarResume a{
+    text-decoration:none;
+    color:#222222;
+}
+.armanResume a:hover, .daniyarResume a:hover{
+    text-decoration: underline;
+}
