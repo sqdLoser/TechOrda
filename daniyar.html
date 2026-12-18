@@ -4,65 +4,79 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Резюме Данияр Серікұлы</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   </head>
-  <body>
-    <a href="index.html"><h3><== Главная страница</h3></a>
-    <hr />
-    <header>
-      <h1>Данияр Серікұлы</h1>
-      <img
-        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd0NWZgwK4tz6qOZiEfVZZc3nyHl5buiXoxFdSBjRIF4A5gHchrD_mcHM3_E0XfUkdLmxw_tvJc6-y-BG0CCwHmh5_U0kDGQcoB0Ib1Nr0Ow&s=10"
-        width="200"
-      />
-      <p>Специалист по работе с клиентами</p>
-      <p>Астана, Казахстан</p>
-      <p>+7(778) 111-11-11, serikuly.daniyar@gmail.com</p>
-    </header>
-    <main>
-      <h2>О себе</h2>
-      <p>
-        Спокойный и внимательный сотрудник. Помогаю покупателям разобраться с
-        заказами, уточнить наличие товара, согласовать время доставки и быстро
-        решить любые вопросы после покупки.
-      </p>
-      <h2>Опыт работы</h2>
-      <table border="2">
-        <tr>
-          <th>Период</th>
-          <th>Место работы</th>
-          <th>Обязанности</th>
-        </tr>
-        <tr>
-          <td>Февраль 2025 - Настоящее время</td>
-          <td>Магазин Уютный Двор</td>
-          <td>
-            Отвечаю на звонки и сообщения покупателей. <br />
-            Проверяю статусы доставок и помогаю при обмене товаров.
-          </td>
-        </tr>
-        <tr>
-          <td>Январь 2024 - Сентябрь 2024</td>
-          <td>Пункт выдачи заказов Быстро</td>
-          <td>
-            Выдавал посылки и принимал возвраты.<br />Помогал клиентам проверять
-            товары при получении.
-          </td>
-        </tr>
-      </table>
-      <h2>Образование</h2>
-      <h3>Колледж сервиса и торговли</h3>
-      <p>Специальность: Коммерция и торговое дело</p>
-      <p>Годы учебы: 2020-2023</p>
-      <h3>Coursera</h3>
-      <p>Специальность: Работа с клиентами</p>
-      <p>Годы учебы: 2024</p>
-      <h2>Навыки и увлечения</h2>
-      <p>Навыки: Вежливо обьясняю детали, умею решать спорные ситуации.</p>
-      <p>
-        Языки: Казахский (родной), Русский (свободный), Английский (базовый)
-      </p>
-      <p>Увлечения: Люблю шахматы, настольные игры и отдых на природе.</p>
-    </main>
-    <footer></footer>
+  <body class="bg-gray-100 p-4">
+    <div class="container mx-auto">
+      <a
+        href="index.html"
+        class="inline-block bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-700"
+        ><h3>Главная страница</h3></a
+      >
+      <hr class="my-4" />
+      <header class="bg-white p-4 rounded border mb-4">
+        <h1 class="text-3xl font-bold mb-2">Данияр Серікұлы</h1>
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRd0NWZgwK4tz6qOZiEfVZZc3nyHl5buiXoxFdSBjRIF4A5gHchrD_mcHM3_E0XfUkdLmxw_tvJc6-y-BG0CCwHmh5_U0kDGQcoB0Ib1Nr0Ow&s=10"
+          width="200"
+          class="rounded mb-2"
+        />
+        <p class="text-lg font-bold">Специалист по работе с клиентами</p>
+        <p class="text-gray-600">Астана, Казахстан</p>
+        <p class="text-gray-600">
+          +7(778) 111-11-11, serikuly.daniyar@gmail.com
+        </p>
+      </header>
+      <main class="grid grid-cols-12 gap-4">
+        <div class="col-span-12 md:col-span-8 bg-white p-4 rounded border">
+          <h2 class="text-xl font-bold mb-2">О себе</h2>
+          <p class="mb-4">
+            Спокойный и внимательный сотрудник. Помогаю покупателям разобраться
+            с заказами, уточнить наличие товара, согласовать время доставки и
+            быстро решить любые вопросы после покупки.
+          </p>
+          <h2 class="text-xl font-bold mb-2">Опыт работы</h2>
+          <table class="border w-full">
+            <tr class="bg-gray-200">
+              <th class="border p-2">Период</th>
+              <th class="border p-2">Место работы</th>
+              <th class="border p-2">Обязанности</th>
+            </tr>
+            <tr>
+              <td class="border p-2">Февраль 2025 - Настоящее время</td>
+              <td class="border p-2">Магазин Уютный Двор</td>
+              <td class="border p-2">
+                Отвечаю на звонки и сообщения покупателей. <br />
+                Проверяю статусы доставок и помогаю при обмене товаров.
+              </td>
+            </tr>
+            <tr>
+              <td class="border p-2">Январь 2024 - Сентябрь 2024</td>
+              <td class="border p-2">Пункт выдачи заказов Быстро</td>
+              <td class="border p-2">
+                Выдавал посылки и принимал возвраты.<br />Помогал клиентам
+                проверять товары при получении.
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="col-span-12 md:col-span-4 bg-white p-4 rounded border">
+          <h2 class="text-xl font-bold mb-2">Образование</h2>
+          <h3 class="font-bold">Колледж сервиса и торговли</h3>
+          <p>Специальность: Коммерция и торговое дело</p>
+          <p class="mb-3">Годы учебы: 2020-2023</p>
+          <h3 class="font-bold">Coursera</h3>
+          <p>Специальность: Работа с клиентами</p>
+          <p class="mb-4">Годы учебы: 2024</p>
+          <h2 class="text-xl font-bold mb-2">Навыки и увлечения</h2>
+          <p class="mb-1">Навыки: Вежливо обьясняю детали, умею решать спорные ситуации.</p>
+          <p class="mb-1">
+            Языки: Казахский (родной), Русский (свободный), Английский (базовый)
+          </p>
+          <p>Увлечения: Люблю шахматы, настольные игры и отдых на природе.</p>
+        </div>
+      </main>
+      <footer></footer>
+    </div>
   </body>
 </html>
